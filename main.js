@@ -8,5 +8,11 @@ const age = parseInt(ageAsString);
 
 const basePrice = km * pricePerKm;
 
+let finalPrice;
+if (age < 18) finalPrice = basePrice * .8;
+else if (age >= 65) finalPrice = basePrice * .6;
+else finalPrice = basePrice;
+
+console.log(`final price: ${finalPrice.toFixed(2)}`);
 
 
